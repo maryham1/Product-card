@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh
+}
+section{
+    width:700px;
+    height:500px;
+    padding:30px;
+    background-color: rgb(148, 0, 0);
+    display:flex;
+    padding:20px;
+    border-radius:20px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+section .first-div{
+    width:300px;
+    height:200px;
+    background-color:rgb(250, 121, 143);
+    padding:20px;
+    border-radius:20px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    color:white;
+    box-shadow: 5px 5px 15px rgba(0,0,0 0.3);
+      
+}
+.first-div img{
+    position:relative;
+    width:100px;
+    height:100px;
+    left:25%;
+    top:10%;
+}
+.second-div{
+    background-color:rgb(116, 7, 7);
+    width:300px;
+    height:260px;
+    border-radius:20px;
+    margin-top:-20px;
+    padding:20px;
+
+}
+.second-div h2{
+    color:white;
+    font-family: monospace;
+    font-weight: bold;
+    font-size:17px;
+}
+.second-div button{
+    padding:5px;
+    background-color:transparent;
+    border:1px solid white;
+    border-radius:5px;
+    color:white;
+}
+.helmet_info{
+    color:white;
+    margin-top:25px;
+    font-family:sans-serif;
+}
+.price_div{
+    display:flex;
+    gap:30px;
+    margin-top:50px;
+}
+.price_div button{
+    background-color: rgb(255, 93, 120);
+    padding:10px;
+    text-align: center;
+    width:300px;
+    color:white;
+    border:1px solid rgb(255, 93, 120);
+    font-size:15px;
+    
+}
+.price_div button:hover{
+     color: rgb(145, 2, 26);
+     background-color:white;
+      border:1px solid white;
+}
